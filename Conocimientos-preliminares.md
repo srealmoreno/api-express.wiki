@@ -608,36 +608,6 @@ Json:
 [Structure of Json](https://www.json.org/json-en.html)  
 [JsonAPI](https://jsonapi.org/)  
 
-Docker:
-
-[Install](https://docs.docker.com/engine/install/linux/)  
-[Docker Pull](https://docs.docker.com/engine/reference/commandline/pull/)  
-[Docker Image](https://docs.docker.com/engine/reference/commandline/image/)  
-[Docker Run](https://docs.docker.com/engine/reference/commandline/run/)  
-[Docker Start](https://docs.docker.com/engine/reference/commandline/start/)  
-[Docker Stop](https://docs.docker.com/engine/reference/commandline/stop/)  
-[Docker mysql](https://hub.docker.com/_/mysql)
-
-Express:
-
-[Express api](https://expressjs.com/en/api.html)  
-[Express json](https://expressjs.com/en/api.html#res.json)  
-[Express urlencoded](https://expressjs.com/en/api.html#express.urlencoded)  
-[Express request body](https://expressjs.com/en/api.html#req.body)  
-[Express request query](https://expressjs.com/en/api.html#req.query)  
-[Express request param](https://expressjs.com/en/api.html#app.param)  
-[Express GET Method](https://expressjs.com/en/api.html#app.get.method)  
-[Express POST Method](https://expressjs.com/en/api.html#app.post.method)  
-[Express PUT Method](https://expressjs.com/en/api.html#app.put.method)  
-[Express DELETE Method](https://expressjs.com/en/api.html#app.delete.method)  
-[Express Response Status](https://expressjs.com/en/api.html#res.status)  
-
-Extensiones vscode:
-
-[Docker](https://github.com/microsoft/vscode-docker)  
-[Database Client](https://github.com/cweijan/vscode-database-client)  
-[Thunder Client](https://github.com/rangav/thunder-client-support)  
-
 ---
 
 ## Autor
