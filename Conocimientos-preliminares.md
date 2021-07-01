@@ -1,5 +1,3 @@
-# Conocimientos preliminares
-
 ## Indíce
 
 - [Protocolo HTTP](#protocolo-http)
