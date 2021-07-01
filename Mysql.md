@@ -137,6 +137,9 @@ query("DELETE FROM usuarios WHERE id = :id AND nombre = :nombre", {
 ## Referencias
 
 [Express mysql](https://expressjs.com/es/guide/database-integration.html#mysql)  
+[Pool Connection](https://es.wikipedia.org/wiki/Connection_pool)  
+[Mysql pool](https://github.com/mysqljs/mysql#pooling-connections)  
+[Promisify in Node](https://medium.com/@suyashmohan/util-promisify-in-node-js-v8-d07ef4ea8c53)  
 [Mysql error codes](https://github.com/sambrmg/mysql-error-codes)  
 [Sql Injection](https://en.wikipedia.org/wiki/SQL_injection)  
 [Sql Injection in Nodejs](https://www.veracode.com/blog/secure-development/how-prevent-sql-injection-nodejs)
